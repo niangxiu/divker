@@ -1,4 +1,3 @@
-# Path-Kernel algorithm for linear response of unstable diffusion processes
-\
+# Path-divergence algorithm for scores of random systems
 
-A Monte-Carlo type algorithm for computing the score of SDEs. This code accompanies the paper: "Differentiating unstable diffusion", Angxiu Ni, https://arxiv.org/abs/2503.00718
+A Monte-Carlo type algorithm for computing the score of random dynamical system and SDEs. This code accompanies the paper: "Divergence-Kernel method for scores of random systems", Angxiu Ni, (https://arxiv.org/abs/2507.04035)
