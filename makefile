@@ -1,14 +1,13 @@
-run :
-	shutdown -c
-	@rm -f *p *png log
-	@rm -rf __pycache__
-	python3 -u plot.py | tee log
-	shutdown 20
+PYTHON ?= python
 
-clean :
-	@rm -f *p log
-	@rm -rf __pycache__
+.PHONY: all one lorenz two
+all: one lorenz two
 
-clean2 :
-	@rm -f *p *png log
-	@rm -rf __pycache__
+one:
+	$(PYTHON) 1d.py
+
+lorenz:
+	$(PYTHON) lorenz.py
+
+two:
+	$(PYTHON) 2dad.py
